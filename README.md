@@ -55,26 +55,7 @@ It is organized with a feature-based structure and uses modern Flutter tools suc
 
 </div>
 
----
 
-## 🛠 Tech Stack
-
-- **Flutter**
-- **Dart**
-- **flutter_bloc / bloc**
-- **Dio**
-- **go_router**
-- **get_it**
-- **cached_network_image**
-- **url_launcher**
-- **google_fonts**
-- **equatable**
-- **dartz**
-- **skeletonizer**
-- **shimmer**
-- **font_awesome_flutter**
-
----
 
 ## 🧱 Project Structure
 
